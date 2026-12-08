@@ -112,6 +112,9 @@ export function TitleScreen({ canResume, error, onStart, onResume }: Props) {
           )}
         </div>
         {error && <p className="start-error">{error}</p>}
+        <p className="made-by">
+          <a href="https://www.khomeriki.design/" rel="author">Designed &amp; built by Nodari Khomeriki</a>
+        </p>
       </form>
     </main>
   );

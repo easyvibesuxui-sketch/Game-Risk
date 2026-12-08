@@ -288,6 +288,18 @@ button {
   font-weight: 600;
   margin: 12px 0 0;
 }
+.made-by {
+  text-align: center;
+  margin: 18px 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.made-by a {
+  color: inherit;
+}
+.made-by a:hover {
+  color: var(--crimson);
+}
 
 /* Campaign layout */
 .campaign {
